@@ -13,3 +13,11 @@ Release checklist:
 python setup.py sdist
 twine upload dist/*
 ```
+
+Release Notes for 1.3
+=====================
+
+* Introduces *compact axis-angle* as a new concept to represent orientations and adds conversions from and to axis-angle, quaternion, and rotation matrix
+* Uses compact axis-angle to represent angular velocities
+* Adds function to compute time derivatives of a quaternion sequence
+* Adds function to integrate angular velocities to a sequence of quaternions
