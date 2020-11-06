@@ -25,4 +25,4 @@ Release Notes for 1.3
 * Extends plotting function for cylinders to include cylindrical shells
 * Plots convex hull of meshes by default when plotting URDFs to speed up visualization
 * Passes option 'prog' to pydot
-* Add function plot_vector
+* Adds function plot_vector
