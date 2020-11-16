@@ -26,3 +26,6 @@ Release Notes for 1.3
 * Plots convex hull of meshes by default when plotting URDFs to speed up visualization
 * Passes option 'prog' to pydot
 * Adds function plot_vector
+* Less confusing documentation of active, passive, extrinsic, and intrinsic rotation conventions
+* Documents how multiple transformations should be modeled
+* Adds additional functions to convert Tait-Bryan or Euler angles to rotation matrices
