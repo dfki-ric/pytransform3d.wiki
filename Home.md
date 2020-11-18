@@ -29,3 +29,4 @@ Release Notes for 1.3
 * Less confusing documentation of active, passive, extrinsic, and intrinsic rotation conventions
 * Documents how multiple transformations should be modeled
 * Adds additional functions to convert Tait-Bryan or Euler angles to rotation matrices
+* Adds vector_to_direction, vectors_to_directions, and vectors_to_points
