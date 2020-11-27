@@ -17,4 +17,4 @@ twine upload dist/*
 Release Notes for 1.4
 =====================
 
-None yet
+* Adds major improvement of pytransform3d's visualization and animation capabilities: a renderer based on Open3D's visualizer which is fast and easily accessible. In addition to meshes it can also easily render large point clouds etc. The interface that is exposed by pytransform3d is similar to matplotlib.
