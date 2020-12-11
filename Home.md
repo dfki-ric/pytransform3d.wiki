@@ -21,3 +21,4 @@ Release Notes for 1.4
 * Adds `axis_angle_from_two_directions`
 * Adds support for prismatic and continuous URDF joints
 * Adds option to turn checks in TransformManager off to make it faster
+* Adds support for material tag in URDF parser
