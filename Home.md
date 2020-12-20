@@ -17,4 +17,6 @@ twine upload dist/*
 Release Notes for 1.5
 =====================
 
-None yet.
+* Adds functions `vector_projection` and `check_skew_symmetric_matrix`
+* Adds screw parameters, screw axis, exponential coordinates of transformations, unit twist, and matrix logarithm as new representations for transformations
+* Improves documentation of SE(3)
