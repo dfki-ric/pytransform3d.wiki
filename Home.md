@@ -22,3 +22,4 @@ Release Notes for 1.5
 * Improves documentation of SE(3)
 * Adds function `adjoint_from_transformation`
 * Adds method `TransformManager.remove_transform`
+* Adds functions `norm_matrix` and `matrix_from_two_vectors`
