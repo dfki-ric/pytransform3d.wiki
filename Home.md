@@ -21,3 +21,4 @@ Release Notes for 1.5
 * Adds screw parameters, screw axis, exponential coordinates of transformations, screw matrix, and matrix logarithm as new representations for transformations
 * Improves documentation of SE(3)
 * Adds function `adjoint_from_transformation`
+* Adds method `TransformManager.remove_transform`
