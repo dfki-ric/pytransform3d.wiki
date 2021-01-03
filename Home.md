@@ -17,4 +17,4 @@ twine upload dist/*
 Release Notes for 1.6
 =====================
 
-None yet.
+* Adds all 24 Euler angle conventions (conversion to rotation matrix and from rotation matrix)
