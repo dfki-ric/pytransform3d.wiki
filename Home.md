@@ -18,3 +18,4 @@ Release Notes for 1.6
 =====================
 
 * Adds all 24 Euler angle conventions (conversion to rotation matrix and from rotation matrix)
+* Adds option to convert 'package://' in URDF files to a specified directory
