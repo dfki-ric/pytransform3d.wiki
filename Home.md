@@ -21,3 +21,4 @@ Release Notes for 1.6
 * Adds option to convert 'package://' in URDF files to a specified directory
 * Adds options to control appearance of collision objects and visuals in plots: wireframe, convex hull, alpha value
 * Compute vertex normals of meshes before rendering
+* Fixes visualization of TransformManager
