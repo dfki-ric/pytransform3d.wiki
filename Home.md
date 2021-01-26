@@ -17,4 +17,6 @@ twine upload dist/*
 Release Notes for 1.7
 =====================
 
-None yet.
+* Adds batch conversions of orientation and pose representations and similar operations
+* Adds function `norm_exponential_coordinates`
+* Adds tables of content for longer documentation pages
