@@ -34,8 +34,10 @@ flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E
 pytest
 ======
 
+depndencies: pytest pytest-cov
+
 ```bash
-pytest -W ignore::DeprecationWarning pytransform3d
+pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d
 ```
 
 Release Notes for 1.8
