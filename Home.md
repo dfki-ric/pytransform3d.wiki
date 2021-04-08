@@ -43,4 +43,4 @@ pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d
 Release Notes for 1.8
 =====================
 
-None yet.
+* Adds unit dual quaternions as a new representation of transformations.
