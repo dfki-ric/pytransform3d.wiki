@@ -44,3 +44,4 @@ Release Notes for 1.8
 =====================
 
 * Adds unit dual quaternions as a new representation of transformations.
+* Adds a function to visualize a camera configuration in 3D.
