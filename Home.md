@@ -46,3 +46,4 @@ Release Notes for 1.8
 * Adds unit dual quaternions as a new representation of transformations.
 * Adds batch operations on unit dual quaternions.
 * Adds a function to visualize a camera configuration in 3D.
+* Fixes deprecation warnings of numpy and matplotlib.
