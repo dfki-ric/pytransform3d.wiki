@@ -45,5 +45,6 @@ Release Notes for 1.8
 
 * Adds unit dual quaternions as a new representation of transformations.
 * Adds batch operations on unit dual quaternions.
+* Adds screw linear interpolation (ScLERP) for dual quaternions.
 * Adds functions to visualize and plot a camera configuration in 3D.
 * Fixes deprecation warnings of numpy and matplotlib.
