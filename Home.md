@@ -24,11 +24,12 @@ python setup.py sdist
 twine upload dist/*
 ```
 
-Flake 8
-=======
+Tools
+=====
 
 ```bash
 flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E303 --statistics
+pylint
 ```
 
 pytest
