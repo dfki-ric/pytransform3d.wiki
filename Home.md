@@ -40,12 +40,7 @@ depndencies: pytest pytest-cov
 pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d
 ```
 
-Release Notes for 1.8
+Release Notes for 1.9
 =====================
 
-* Adds unit dual quaternions as a new representation of transformations.
-* Adds batch operations on unit dual quaternions.
-* Adds screw linear interpolation (ScLERP) for dual quaternions.
-* Adds functions to visualize and plot a camera configuration in 3D.
-* Adds function to remove an artist from the Open3D visualizer.
-* Fixes deprecation warnings of numpy and matplotlib.
+None yet.
