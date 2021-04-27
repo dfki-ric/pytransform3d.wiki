@@ -47,4 +47,5 @@ Release Notes for 1.8
 * Adds batch operations on unit dual quaternions.
 * Adds screw linear interpolation (ScLERP) for dual quaternions.
 * Adds functions to visualize and plot a camera configuration in 3D.
+* Adds function to remove an artist from the Open3D visualizer.
 * Fixes deprecation warnings of numpy and matplotlib.
