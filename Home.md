@@ -49,4 +49,6 @@ Checklist for New Features
 Release Notes for 1.9
 =====================
 
-None yet.
+**Refactoring**
+
+* large modules are split into multiple files (non-breaking change)
