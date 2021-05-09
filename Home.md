@@ -30,6 +30,7 @@ Tools
 ```bash
 flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E303 --statistics
 pylint -d C0103,R1725,R0205 --extension-pkg-whitelist=numpy,open3d pytransform3d
+mypy --check-untyped-defs pytransform3d
 ```
 
 pytest
