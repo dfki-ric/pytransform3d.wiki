@@ -3,7 +3,9 @@ Welcome to the pytransform3d wiki!
 Notes
 =====
 
-Release checklist:
+Release Checklist
+-----------------
+
 
 * Update version number
 * Make github release
@@ -25,21 +27,13 @@ twine upload dist/*
 ```
 
 Tools
-=====
+-----
 
 ```bash
 flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E303 --statistics
 pylint -d C0103,R1725,R0205 --extension-pkg-whitelist=numpy,open3d pytransform3d
 mypy --check-untyped-defs pytransform3d
-```
-
-pytest
-======
-
-depndencies: pytest pytest-cov
-
-```bash
-pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d
+pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d  # depndencies: pytest pytest-cov
 ```
 
 Release Notes for 1.9
