@@ -36,6 +36,16 @@ mypy --check-untyped-defs pytransform3d
 pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d  # depndencies: pytest pytest-cov
 ```
 
+Checklist for New Features
+--------------------------
+
+- [ ] are there tests for every branch and special case?
+- [ ] does it have docstrings?
+- [ ] does it have type hints in the corresponding .pyi file?
+- [ ] is it included in the API documentation?
+- [ ] should it be part of the user documentation?
+- [ ] should it be included in any example script?
+
 Release Notes for 1.9
 =====================
 
