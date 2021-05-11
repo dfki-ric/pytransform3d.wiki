@@ -52,4 +52,5 @@ Release Notes for 1.9
 
 **Refactoring**
 
-* large modules are split into multiple files (non-breaking change)
+* Large modules are split into multiple files (non-breaking change)
+* Adds type hints for static type checking in additional type stubs (files with ending .pyi)
