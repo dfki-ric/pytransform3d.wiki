@@ -54,3 +54,7 @@ Release Notes for 1.9
 
 * Large modules are split into multiple files (non-breaking change)
 * Adds type hints for static type checking in additional type stubs (files with ending .pyi)
+
+**Features**
+
+* Adds `trajectories.invert_transforms` to invert multiple transformation matrices at once
