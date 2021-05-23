@@ -53,8 +53,16 @@ Release Notes for 1.9
 **Refactoring**
 
 * Large modules are split into multiple files (non-breaking change)
+* Refactoring of URDF parser
 
 **Features**
 
 * Adds type hints for static type checking in additional type stubs (files with ending .pyi)
 * Adds `trajectories.invert_transforms` to invert multiple transformation matrices at once
+* Adds function to parse inertial tag in URDF
+* Makes some validations before conversions optional
+* Adds option to visualize ellipsoid
+
+**Bugfixes**
+
+* Fixes numerical issue in conversion from matrix to axis-angle representation
