@@ -54,6 +54,7 @@ Release Notes for 1.9
 
 * Large modules are split into multiple files (non-breaking change)
 * Refactoring of URDF parser
+* Matplotlib is not strictly necessary anymore to use the core code of pytransform3d without its plotting features
 
 **Features**
 
