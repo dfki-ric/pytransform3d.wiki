@@ -25,7 +25,7 @@ git add *
 python setup.py sdist
 twine upload dist/*
 ```
-* Update version in conda recipe: https://github.com/conda-forge/staged-recipes/blob/master/recipes/pytransform3d/meta.yaml#L2
+* Update version in conda forge: https://conda-forge.org/docs/maintainer/updating_pkgs.html#example-workflow-for-updating-a-package
 
 Tools
 -----
