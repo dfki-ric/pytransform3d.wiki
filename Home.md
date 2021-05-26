@@ -25,7 +25,7 @@ git add *
 python setup.py sdist
 twine upload dist/*
 ```
-* Update version in conda forge: https://conda-forge.org/docs/maintainer/updating_pkgs.html#example-workflow-for-updating-a-package
+* Update version in conda forge: [1](https://conda-forge.org/docs/maintainer/updating_pkgs.html#example-workflow-for-updating-a-package) [2](https://conda-forge.org/docs/maintainer/updating_pkgs.html#forking-and-pull-requests)
 
 Tools
 -----
