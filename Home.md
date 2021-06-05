@@ -64,6 +64,7 @@ Release Notes for 1.9
 * Adds function to parse inertial tag in URDF
 * Makes some validations before conversions optional
 * Adds option to visualize ellipsoid
+* Adds rotors as a new concept to represent rotations
 
 **Bugfixes**
 
