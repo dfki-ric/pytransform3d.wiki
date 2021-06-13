@@ -57,6 +57,7 @@ flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E
 pylint -d C0103,R1725,R0205 --extension-pkg-whitelist=numpy,open3d pytransform3d
 mypy --check-untyped-defs pytransform3d
 pytest -W ignore::DeprecationWarning --cov=pytransform3d pytransform3d  # dependencies: pytest pytest-cov
+darglint --docstring-style numpy pytransform3d
 ```
 
 Checklist for New Features
