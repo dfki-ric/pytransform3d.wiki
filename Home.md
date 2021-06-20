@@ -11,7 +11,6 @@ Notes
 Release Checklist
 -----------------
 
-
 * Update version number
 * Make github release
 * Update documentation
@@ -29,6 +28,16 @@ git add *
 ```
 python setup.py sdist
 twine upload dist/*
+```
+* Test PyPI release in docker container:
+```
+docker run -it ubuntu:20.04
+apt update
+apt install python3 python3-pip git
+pip3 install pytransform3d[test]
+git clone https://github.com/rock-learning/pytransform3d.git
+cd pytransform3d/pytransform3d/test
+nosetests
 ```
 * Update version in conda forge: [1](https://conda-forge.org/docs/maintainer/updating_pkgs.html#example-workflow-for-updating-a-package) [2](https://conda-forge.org/docs/maintainer/updating_pkgs.html#forking-and-pull-requests)
 
