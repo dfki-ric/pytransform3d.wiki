@@ -3,6 +3,7 @@ Welcome to the pytransform3d wiki!
 Release Notes for 1.10
 ======================
 
+* Adds `pytransform3d.rotations.plane_basis_from_normal`
 * Adds `plot_ellipsoid`, `plot_capsule`, and `plot_cone` to `pytransform3d.plot_utils`
 * Adds visualization of capsule and cone
 
