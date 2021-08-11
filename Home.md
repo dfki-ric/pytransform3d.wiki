@@ -7,6 +7,8 @@ Release Notes for 1.10
 * Adds `plot_ellipsoid`, `plot_capsule`, and `plot_cone` to `pytransform3d.plot_utils`
 * Adds visualization of capsule and cone
 * Adds `pytransform.coordinates` to convert between different coordinate systems (Cartesian, spherical, cylindrical)
+* Adds function to make batch conversions between scalar last and scalar first quaternions
+* Adds `trajectories.concat_one_to_many` to apply one transformation to multiple others
 
 Notes
 =====
