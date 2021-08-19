@@ -1,7 +1,9 @@
 Welcome to the pytransform3d wiki!
 
-Release Notes for 1.10
-======================
+Release Notes for 1.10.0
+========================
+
+As of version 1.10.0 pytransform3d will use [semantic versioning](https://semver.org/). New versions will be developed on the branch `develop` and each merge to the master branch will result in a new version.
 
 * Adds `pytransform3d.rotations.plane_basis_from_normal`
 * Adds `plot_ellipsoid`, `plot_capsule`, and `plot_cone` to `pytransform3d.plot_utils`
