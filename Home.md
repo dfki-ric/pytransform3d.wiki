@@ -11,6 +11,7 @@ As of version 1.10.0 pytransform3d will use [semantic versioning](https://semver
 * Adds `pytransform.coordinates` to convert between different coordinate systems (Cartesian, spherical, cylindrical)
 * Adds function to make batch conversions between scalar last and scalar first quaternions
 * Adds `trajectories.concat_one_to_many` to apply one transformation to multiple others
+* Relaxes thresholds for screw axis validation
 
 Notes
 =====
