@@ -1,6 +1,6 @@
 Welcome to the pytransform3d wiki!
 
-Release Notes for 1.10.1
+Release Notes for 1.11.0
 ========================
 
 None yet.
