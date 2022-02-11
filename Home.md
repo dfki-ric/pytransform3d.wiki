@@ -28,10 +28,10 @@ twine upload dist/*
 ```
 docker run -it ubuntu:20.04
 apt update
-apt install python3 python3-pip git
+apt install -y python3 python3-pip git
 pip3 install pytransform3d[test]
 git clone https://github.com/rock-learning/pytransform3d.git
-cd pytransform3d/pytransform3d/test
+cd pytransform3d
 nosetests
 ```
 * Update version in conda forge, merge request will be done automatically by a bot (more info: [1](https://conda-forge.org/docs/maintainer/updating_pkgs.html#example-workflow-for-updating-a-package) [2](https://conda-forge.org/docs/maintainer/updating_pkgs.html#forking-and-pull-requests))
