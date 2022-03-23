@@ -7,6 +7,7 @@ Release Checklist
 -----------------
 
 * Update version number
+* Merge develop to master
 * Make github release
 * Update documentation
 ```
