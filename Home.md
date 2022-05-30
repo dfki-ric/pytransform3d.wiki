@@ -6,7 +6,9 @@ Notes
 Release 2.0.0
 -------------
 
-### Deprecations
+### Breaking Changes
+
+Removed functions / constants:
 
 - pytransform3d.rotations.matrix_from
 - pytransform3d.rotations.matrix_from_angle
