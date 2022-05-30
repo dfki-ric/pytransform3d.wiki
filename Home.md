@@ -1,12 +1,8 @@
 Welcome to the pytransform3d wiki!
 
-Notes
-=====
+# Release 2.0.0
 
-Release 2.0.0
--------------
-
-### Breaking Changes
+## Breaking Changes
 
 Removed functions / constants:
 
@@ -20,6 +16,9 @@ Removed functions / constants:
 - pytransform3d.rotations.assert_euler_zyx_equal
 - pytransform3d.rotations.e_xyz_id
 - pytransform3d.rotations.e_zyx_id
+
+Notes
+=====
 
 Release Checklist
 -----------------
