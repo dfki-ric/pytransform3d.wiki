@@ -3,6 +3,22 @@ Welcome to the pytransform3d wiki!
 Notes
 =====
 
+Release 2.0.0
+-------------
+
+### Deprecations
+
+- pytransform3d.rotations.matrix_from
+- pytransform3d.rotations.matrix_from_angle
+- pytransform3d.rotations.matrix_from_euler_xyz
+- pytransform3d.rotations.matrix_from_euler_zyx
+- pytransform3d.rotations.euler_xyz_from_matrix
+- pytransform3d.rotations.euler_zyx_from_matrix
+- pytransform3d.rotations.assert_euler_xyz_equal
+- pytransform3d.rotations.assert_euler_zyx_equal
+- pytransform3d.rotations.e_xyz_id
+- pytransform3d.rotations.e_zyx_id
+
 Release Checklist
 -----------------
 
