@@ -31,7 +31,7 @@ Release Checklist
 cd doc
 make clean
 make html
-git clone git@github.com:rock-learning/pytransform3d.git --branch gh-pages
+git clone git@github.com:dfki-ric/pytransform3d.git --branch gh-pages
 cd pytransform3d
 rm -rf *
 cp -R ../build/html/* .
@@ -48,7 +48,7 @@ docker run -it ubuntu:20.04
 apt update
 apt install -y python3 python3-pip git
 pip3 install pytransform3d[test]
-git clone https://github.com/rock-learning/pytransform3d.git
+git clone https://github.com/dfki-ric/pytransform3d.git
 cd pytransform3d
 MPLBACKEND=Agg nosetests -sv pytransform3d/ --with-coverage
 ```
