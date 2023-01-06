@@ -62,4 +62,4 @@ Checklist for New Features
 Download Statistics
 -------------------
 
-[pypy](https://pepy.tech/project/pytransform3d)
+[pepy](https://pepy.tech/project/pytransform3d)
