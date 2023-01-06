@@ -58,3 +58,8 @@ Checklist for New Features
 - [ ] run flake8, pylint, and mypy
 - [ ] should it be part of the user documentation?
 - [ ] should it be included in any example script?
+
+Download Statistics
+-------------------
+
+[pypy](https://pepy.tech/project/pytransform3d)
