@@ -24,6 +24,7 @@ git add *
 ```
 python setup.py sdist
 twine upload dist/*
+rm -rf dist/
 ```
 * Test PyPI release in docker container:
 ```
