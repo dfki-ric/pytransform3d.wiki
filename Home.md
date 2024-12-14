@@ -36,7 +36,7 @@ git clone https://github.com/dfki-ric/pytransform3d.git
 cd pytransform3d
 MPLBACKEND=Agg nosetests -sv pytransform3d/ --with-coverage
 ```
-* Update version in conda forge, merge request will be done automatically by a bot (more info: [1](https://conda-forge.org/docs/maintainer/updating_pkgs.html#example-workflow-for-updating-a-package) [2](https://conda-forge.org/docs/maintainer/updating_pkgs.html#forking-and-pull-requests))
+* Update version in conda forge, merge request will be done automatically by a bot
 
 Tools
 -----
