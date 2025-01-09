@@ -28,7 +28,7 @@ rm -rf dist/
 ```
 * Test PyPI release in docker container:
 ```
-docker run -it ubuntu:20.04
+docker run -it ubuntu:24.04
 apt update
 apt install -y python3 python3-pip git
 pip3 install pytransform3d[test]
