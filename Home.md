@@ -34,7 +34,7 @@ apt install -y python3 python3-pip git
 pip3 install pytransform3d[test]
 git clone https://github.com/dfki-ric/pytransform3d.git
 cd pytransform3d
-MPLBACKEND=Agg nosetests -sv pytransform3d/ --with-coverage
+MPLBACKEND=Agg pytest
 ```
 * Update version in conda forge, merge request will be done automatically by a bot
 
