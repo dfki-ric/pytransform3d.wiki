@@ -57,7 +57,7 @@ Checklist for New Features
 - [ ] does it have docstrings?
 - [ ] does it have type hints in the corresponding .pyi file?
 - [ ] is it included in the API documentation?
-- [ ] run flake8, pylint, and mypy
+- [ ] run flake8, pylint, mypy, and black
 - [ ] should it be part of the user documentation?
 - [ ] should it be included in any example script?
 
