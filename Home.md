@@ -43,10 +43,11 @@ Tools
 
 ```bash
 pytest
-flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E303,Q000 --statistics --docstring-style numpy
-pylint -d C0103,R1725,R0205 --extension-pkg-whitelist=numpy,open3d pytransform3d
 mypy --check-untyped-defs pytransform3d
 black . --check
+ruff check --output-format=full .
+flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E303,Q000 --statistics --docstring-style numpy
+pylint -d C0103,R1725,R0205 --extension-pkg-whitelist=numpy,open3d pytransform3d
 darglint --docstring-style numpy pytransform3d
 ```
 
@@ -57,7 +58,7 @@ Checklist for New Features
 - [ ] does it have docstrings?
 - [ ] does it have type hints in the corresponding .pyi file?
 - [ ] is it included in the API documentation?
-- [ ] run flake8, pylint, mypy, and black
+- [ ] run ruff, mypy, and black
 - [ ] should it be part of the user documentation?
 - [ ] should it be included in any example script?
 
