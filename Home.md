@@ -42,10 +42,11 @@ Tools
 -----
 
 ```bash
+pytest
 flake8 pytransform3d examples  --show-source --ignore E402,F401,W503,W504,W605,E303,Q000 --statistics --docstring-style numpy
 pylint -d C0103,R1725,R0205 --extension-pkg-whitelist=numpy,open3d pytransform3d
 mypy --check-untyped-defs pytransform3d
-pytest
+black . --check
 darglint --docstring-style numpy pytransform3d
 ```
 
