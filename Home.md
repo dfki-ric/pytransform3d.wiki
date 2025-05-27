@@ -20,9 +20,9 @@ rm -rf *
 cp -R ../build/html/* .
 git add *
 ```
-* Publish on PYPI:
+* Publish on PYPI (needs `pip install build twine`):
 ```
-python setup.py sdist
+python -m build
 twine upload dist/*
 rm -rf dist/
 ```
