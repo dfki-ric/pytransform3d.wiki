@@ -1,7 +1,5 @@
-Welcome to the pytransform3d wiki!
-
-Notes
-=====
+pytransform3d
+=============
 
 Release Checklist
 -----------------
